@@ -6,9 +6,9 @@
 
 A lightweight plugin for exteraGram and AyuGram on Android.
 
-[![exteraGram](https://img.shields.io/badge/exteraGram-13.1.1-528CCB?style=flat-square)](https://github.com/exteraSquad/exteraGram)
+[![exteraGram](https://img.shields.io/badge/exteraGram-13.1.1-E92E30?style=flat-square)](https://github.com/exteraSquad/exteraGram)
 [![AyuGram](https://img.shields.io/badge/AyuGram-20261104-9568D4?style=flat-square)](https://github.com/AyuGram/AyuGram4A)
-[![Plugin](https://img.shields.io/badge/format-.plugin-52525B?style=flat-square)](#installation)
+[![Plugin](https://img.shields.io/badge/format-.plugin-E92E30?style=flat-square)](#installation)
 
 [![Download](https://img.shields.io/badge/Download-Releases-2EA043?style=for-the-badge&logo=github&logoColor=white)](https://github.com/plsfr/cleannavplugin/releases)
 
